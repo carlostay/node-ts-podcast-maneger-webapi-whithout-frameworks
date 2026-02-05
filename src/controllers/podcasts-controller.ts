@@ -6,7 +6,7 @@ import { PodcastTransferModel } from "../models/podcast-transfer-model.js";
 
 const defaultContentType = { "Content-Type": ContentType.JSON };
 
-export const getListEpisodes = async (req: IncomingMessage, res: ServerResponse) => {
+export const getListEpisodes  = async (req: IncomingMessage, res: ServerResponse) => {
     const content: PodcastTransferModel = await serviceListEpisodes();
 
     res.writeHead(content.statusCode, defaultContentType);
